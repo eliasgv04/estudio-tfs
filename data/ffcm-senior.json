@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:12:44.129Z",
+ "actualizado": "2026-11-30T18:33:33.203Z",
  "jornadas": [
   {
    "n": 1,
@@ -331,32 +331,11 @@
    "descansa": "ACEITES MORAL ORO F.S. \"B\"",
    "partidos": [
     {
-     "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-     "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-     "fecha": "2026-12-05",
-     "hora": "",
-     "campo": "PABELLON REY FELIPE"
-    },
-    {
-     "local": "C.D. SAN CARLOS DEL VALLE",
-     "visitante": "C.D. F.S. CHILLON",
-     "fecha": "2026-12-05",
-     "hora": "",
-     "campo": "PABELLON MANOLO EL DEL BOMBO"
-    },
-    {
      "local": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
      "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
-     "fecha": "2026-12-05",
-     "hora": "",
+     "fecha": "2026-12-04",
+     "hora": "21:15",
      "campo": "P.M. DE DAIMIEL"
-    },
-    {
-     "local": "VILLARRUBIA FS",
-     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
-     "fecha": "2026-12-05",
-     "hora": "",
-     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
     },
     {
      "local": "F.S. PORZUNA",
@@ -373,11 +352,32 @@
      "campo": "PABELLON JUAN DE DIOS ROMAN"
     },
     {
+     "local": "C.D. SAN CARLOS DEL VALLE",
+     "visitante": "C.D. F.S. CHILLON",
+     "fecha": "2026-12-05",
+     "hora": "19:00",
+     "campo": "PABELLON MANOLO EL DEL BOMBO"
+    },
+    {
      "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
      "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
      "fecha": "2026-12-05",
      "hora": "19:00",
      "campo": "P.M. ANTONIO RIVILLA"
+    },
+    {
+     "local": "VILLARRUBIA FS",
+     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
+     "fecha": "2026-12-06",
+     "hora": "12:00",
+     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
+    },
+    {
+     "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
+     "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+     "fecha": "2026-12-08",
+     "hora": "21:00",
+     "campo": "PABELLÓN DON BOSCO"
     }
    ]
   },
