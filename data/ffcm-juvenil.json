@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:12:39.060Z",
+ "actualizado": "2026-12-02T01:25:42.040Z",
  "jornadas": [
   {
    "n": 1,
@@ -228,13 +228,6 @@
      "campo": "P.M. DE CARRION DE CALATRAVA"
     },
     {
-     "local": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
-     "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
-     "fecha": "2026-12-12",
-     "hora": "",
-     "campo": "P.M. DE MEMBRILLA"
-    },
-    {
      "local": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
      "visitante": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
      "fecha": "2026-12-12",
@@ -254,6 +247,13 @@
      "fecha": "2026-12-12",
      "hora": "",
      "campo": "P.M. DE MIGUELTURRA"
+    },
+    {
+     "local": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+     "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
+     "fecha": "2026-12-12",
+     "hora": "19:00",
+     "campo": "P.M. DE MEMBRILLA"
     }
    ]
   },
