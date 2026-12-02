@@ -12,7 +12,7 @@ const Clasificacion = (() => {
     alto: 214, // alto de cada fila
     izquierda: 250,
     derecha: 1790,
-    posicion: { cx: 330, altoNum: 70 },
+    posicion: { cx: 330, altoNum: 70, punto: { x: 277, radio: 9 } },
     escudo: { cx: 480, lado: 150 },
     nombre: { x: 590, altoMayus: 33, anchoMax: 960 },
     puntos: { derecha: 1760, altoNum: 92 },
@@ -26,10 +26,17 @@ const Clasificacion = (() => {
     cabecera: { ...POST.cabecera, base: ARRIBA_STORY - 36, altoMayus: 32 },
     arriba: ARRIBA_STORY,
     alto: Math.floor((Estudio.FORMATOS.story.caja.y1 - 120 - ARRIBA_STORY) / FILAS),
-    posicion: { cx: 335, altoNum: 96 },
+    posicion: { cx: 335, altoNum: 96, punto: { x: 274, radio: 12 } },
     escudo: { cx: 505, lado: 215 },
     nombre: { x: 650, altoMayus: 42, anchoMax: 890 },
     puntos: { derecha: 1760, altoNum: 128 },
+  };
+
+  // Ascensos, marcados con un punto discreto junto a la posición (los colores que usa la
+  // FFCM): sénior, del 1º al 3º ascienden y el 4º va a promoción; juvenil, solo el 1º.
+  const ASCENSOS = {
+    senior: { 1: "#2ecc71", 2: "#2ecc71", 3: "#2ecc71", 4: "#f39c12" },
+    juvenil: { 1: "#2ecc71" },
   };
 
   Object.assign(estado, {
@@ -86,6 +93,14 @@ const Clasificacion = (() => {
       ctx.globalAlpha = nuestro ? 1 : 0.85;
       ctx.fillText(Number.isFinite(pos) ? String(pos) : "", t.posicion.cx, cy + t.posicion.altoNum / 2);
       ctx.globalAlpha = 1;
+      const color = ASCENSOS[estado.equipo]?.[pos];
+      if (color) {
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.arc(t.posicion.punto.x, cy, t.posicion.punto.radio, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.fillStyle = "#fff";
+      }
 
       // Escudo
       const img = escudoFila(f);
