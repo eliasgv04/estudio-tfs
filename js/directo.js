@@ -1,33 +1,46 @@
 /* Plantilla EN DIRECTO (solo story): inicio del partido y descanso.
    Foto a sangre con el borde desenfocado y degradado abajo; abajo, el título en cursiva +
-   Anton ("inicio PARTIDO" / "al DESCANSO"), los escudos y, debajo, los equipos.
+   Anton ("inicio PARTIDO" / "descanso PARTIDO"), los escudos y los equipos.
    - Inicio: escudos juntos (como en el resto de carteles) y el pabellón.
-   - Descanso: escudos a los lados y el marcador al descanso en Playfair en medio.
+   - Descanso: escudos grandes y separados, y debajo el marcador al descanso en Playfair.
    Se rellena con el partido de la semana (el de hoy si se juega hoy) desde la FFCM.
    Todo en px del lienzo de story (2048 x 3641). */
 
 const CX = 1021;
+// Cada momento tiene su propia colocación del bloque de abajo.
 const STORY = {
   plantilla: Estudio.MARCO_STORY,
   degradado: "abajo",
   liga: { x: 230, y: 164, tam: 190 },
-  titulo: { cx: CX, baseCursiva: 2300, altoCursiva: 200, baseAnton: 2560, altoAnton: 230, anchoMax: 1500 },
-  escudos: {
-    inicio: { cx: { local: CX - 175, visitante: CX + 175 } },
-    descanso: { cx: { local: CX - 510, visitante: CX + 510 } },
-    abajo: 3010,
-    nuestro: { ancho: 340, alto: 335 },
-    rival: { ancho: 298, alto: 316 },
-  },
-  marcador: { cx: CX, base: 2900, alto: 230, hueco: 85 },
-  nombres: { cx: CX, base1: 3135, base2: 3195, altoMayus: 38, anchoMax: 1500 },
   pabellon: { cx: CX, base: 3300, altoMayus: 44, anchoMax: 1500 },
+  inicio: {
+    titulo: { cx: CX, baseCursiva: 2300, altoCursiva: 200, baseAnton: 2560, altoAnton: 230, anchoMax: 1500 },
+    escudos: {
+      cx: { local: CX - 175, visitante: CX + 175 },
+      abajo: 3010,
+      nuestro: { ancho: 340, alto: 335 },
+      rival: { ancho: 298, alto: 316 },
+    },
+    nombres: { cx: CX, base1: 3135, base2: 3195, altoMayus: 38, anchoMax: 1500 },
+  },
+  // Descanso: escudos grandes y separados, el resultado debajo y luego los equipos.
+  descanso: {
+    titulo: { cx: CX, baseCursiva: 1990, altoCursiva: 200, baseAnton: 2250, altoAnton: 230, anchoMax: 1500 },
+    escudos: {
+      cx: { local: CX - 300, visitante: CX + 300 },
+      abajo: 2800,
+      nuestro: { ancho: 450, alto: 445 },
+      rival: { ancho: 400, alto: 420 },
+    },
+    marcador: { cx: CX, base: 3105, alto: 230, hueco: 85 },
+    nombres: { cx: CX, base1: 3255, base2: 3315, altoMayus: 38, anchoMax: 1500 },
+  },
 };
 
 const { estado, FUTURA, FUTURA_CONDENSADA, PLAYFAIR, PLAYFAIR_CURSIVA, ANTON } = Estudio;
 Object.assign(estado, { formato: "story", momento: "inicio", golesNuestros: "", golesRival: "" });
 
-const TITULOS = { inicio: ["inicio", "PARTIDO"], descanso: ["al", "DESCANSO"] };
+const TITULOS = { inicio: ["inicio", "PARTIDO"], descanso: ["descanso", "PARTIDO"] };
 
 function pintarTitulo(ctx, t) {
   const [cursiva, fuerte] = TITULOS[estado.momento];
@@ -80,11 +93,11 @@ Estudio.iniciar({
   disenos: { post: STORY, story: STORY },
   sufijoArchivo: () => `${estado.momento}-${estado.rival}`,
   pintarTextos(ctx, D) {
-    pintarTitulo(ctx, D.titulo);
-    const e = D.escudos;
-    Estudio.pintarEscudos(ctx, { ...e, cx: e[estado.momento].cx });
-    if (estado.momento === "descanso") pintarMarcador(ctx, D.marcador);
-    pintarNombres(ctx, D.nombres);
+    const M = D[estado.momento];
+    pintarTitulo(ctx, M.titulo);
+    Estudio.pintarEscudos(ctx, M.escudos);
+    if (M.marcador) pintarMarcador(ctx, M.marcador);
+    pintarNombres(ctx, M.nombres);
     if (estado.momento === "inicio" && estado.pabellon.trim()) {
       const p = D.pabellon;
       ctx.textAlign = "center";
@@ -107,7 +120,7 @@ Textos.iniciar(() => {
   }
   const [gl, gv] = marcador();
   return Textos.unir(
-    ["{c:al} {f:DESCANSO} ⏸️"],
+    ["{c:descanso} {f:PARTIDO} ⏸️"],
     [`${local} {f:${gl || 0} - ${gv || 0}} ${visitante}`],
     ["¡A por la segunda parte! 💛💚"],
   );
