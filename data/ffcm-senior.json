@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T14:26:07.303Z",
+ "actualizado": "2026-12-05T15:17:11.520Z",
  "jornadas": [
   {
    "n": 1,
@@ -133,6 +133,14 @@
   },
   {
    "pos": 2,
+   "equipo": "CONSTR. NACO F.S. PIEDRABUENA",
+   "pts": 21,
+   "pj": 9,
+   "gf": 46,
+   "gc": 23
+  },
+  {
+   "pos": 3,
    "equipo": "VILLARRUBIA FS",
    "pts": 16,
    "pj": 7,
@@ -140,20 +148,12 @@
    "gc": 22
   },
   {
-   "pos": 3,
+   "pos": 4,
    "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
    "pts": 16,
    "pj": 7,
    "gf": 29,
    "gc": 18
-  },
-  {
-   "pos": 4,
-   "equipo": "CONSTR. NACO F.S. PIEDRABUENA",
-   "pts": 18,
-   "pj": 8,
-   "gf": 37,
-   "gc": 22
   },
   {
    "pos": 5,
@@ -239,9 +239,9 @@
    "pos": 15,
    "equipo": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
    "pts": 0,
-   "pj": 7,
-   "gf": 12,
-   "gc": 47
+   "pj": 8,
+   "gf": 13,
+   "gc": 56
   }
  ],
  "partidos": {
@@ -335,49 +335,59 @@
      "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
      "fecha": "2026-12-04",
      "hora": "21:15",
-     "campo": "P.M. DE DAIMIEL"
+     "campo": "P.M. DE DAIMIEL",
+     "goles": [
+      1,
+      9
+     ]
     },
     {
      "local": "C.D. SAN CARLOS DEL VALLE",
      "visitante": "C.D. F.S. CHILLON",
      "fecha": "2026-12-05",
      "hora": "19:00",
-     "campo": "PABELLON MANOLO EL DEL BOMBO"
+     "campo": "PABELLON MANOLO EL DEL BOMBO",
+     "goles": null
     },
     {
      "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
      "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
      "fecha": "2026-12-05",
      "hora": "19:00",
-     "campo": "P.M. ANTONIO RIVILLA"
+     "campo": "P.M. ANTONIO RIVILLA",
+     "goles": null
     },
     {
      "local": "FUTSAL CORRALEÑO",
      "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "fecha": "2026-12-05",
      "hora": "20:00",
-     "campo": "PABELLON JUAN DE DIOS ROMAN"
+     "campo": "PABELLON JUAN DE DIOS ROMAN",
+     "goles": null
     },
     {
      "local": "VILLARRUBIA FS",
      "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
      "fecha": "2026-12-06",
      "hora": "12:00",
-     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
+     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS",
+     "goles": null
     },
     {
      "local": "F.S. PORZUNA",
      "visitante": "FUTBOL SALA RENACER ARGAMASILLA",
      "fecha": "2026-12-06",
      "hora": "12:30",
-     "campo": "P.M. DE PORZUNA"
+     "campo": "P.M. DE PORZUNA",
+     "goles": null
     },
     {
      "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
      "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
      "fecha": "2026-12-08",
      "hora": "21:00",
-     "campo": "PABELLÓN DON BOSCO"
+     "campo": "PABELLÓN DON BOSCO",
+     "goles": null
     }
    ]
   },
