@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:17:06.652Z",
+ "actualizado": "2026-12-06T15:20:10.733Z",
  "jornadas": [
   {
    "n": 1,
@@ -77,19 +77,19 @@
  "clasificacion": [
   {
    "pos": 1,
+   "equipo": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
+   "pts": 12,
+   "pj": 4,
+   "gf": 36,
+   "gc": 15
+  },
+  {
+   "pos": 2,
    "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
    "pts": 12,
    "pj": 4,
    "gf": 20,
    "gc": 2
-  },
-  {
-   "pos": 2,
-   "equipo": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-   "pts": 9,
-   "pj": 3,
-   "gf": 27,
-   "gc": 13
   },
   {
    "pos": 3,
@@ -143,9 +143,9 @@
    "pos": 9,
    "equipo": "C.D. CARRIÓN DE CALATRAVA F.S.",
    "pts": 1,
-   "pj": 3,
-   "gf": 10,
-   "gc": 14
+   "pj": 4,
+   "gf": 12,
+   "gc": 23
   },
   {
    "pos": 10,
