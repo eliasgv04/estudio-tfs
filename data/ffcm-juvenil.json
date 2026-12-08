@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:20:10.733Z",
+ "actualizado": "2026-12-08T17:46:10.483Z",
  "jornadas": [
   {
    "n": 1,
@@ -235,25 +235,25 @@
      "campo": "P.M. ANTONIO SERRANO"
     },
     {
-     "local": "MOLINA CARPINEROS MORAL FS",
-     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
-     "fecha": "2026-12-12",
-     "hora": "",
-     "campo": "P.M. DE MORAL DE CALATRAVA"
-    },
-    {
-     "local": "MIGUELTURRA F.S.",
-     "visitante": "FUTSAL CORRALEÑO",
-     "fecha": "2026-12-12",
-     "hora": "",
-     "campo": "P.M. DE MIGUELTURRA"
-    },
-    {
      "local": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
      "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
      "fecha": "2026-12-12",
      "hora": "19:00",
      "campo": "P.M. DE MEMBRILLA"
+    },
+    {
+     "local": "MIGUELTURRA F.S.",
+     "visitante": "FUTSAL CORRALEÑO",
+     "fecha": "2026-12-12",
+     "hora": "19:00",
+     "campo": "P.M. DE MIGUELTURRA"
+    },
+    {
+     "local": "MOLINA CARPINEROS MORAL FS",
+     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "fecha": "2026-12-13",
+     "hora": "16:15",
+     "campo": "P.M. DE MORAL DE CALATRAVA"
     }
    ]
   },
