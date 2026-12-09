@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T17:46:06.762Z",
+ "actualizado": "2026-12-09T20:05:01.846Z",
  "jornadas": [
   {
    "n": 1,
@@ -158,21 +158,13 @@
   {
    "pos": 5,
    "equipo": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-   "pts": 15,
-   "pj": 8,
-   "gf": 45,
-   "gc": 36
+   "pts": 18,
+   "pj": 9,
+   "gf": 51,
+   "gc": 39
   },
   {
    "pos": 6,
-   "equipo": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-   "pts": 12,
-   "pj": 7,
-   "gf": 32,
-   "gc": 28
-  },
-  {
-   "pos": 7,
    "equipo": "C.D. SAN CARLOS DEL VALLE",
    "pts": 13,
    "pj": 8,
@@ -180,7 +172,7 @@
    "gc": 28
   },
   {
-   "pos": 8,
+   "pos": 7,
    "equipo": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
    "pts": 12,
    "pj": 8,
@@ -188,12 +180,20 @@
    "gc": 29
   },
   {
-   "pos": 9,
+   "pos": 8,
    "equipo": "FUTBOL SALA RENACER ARGAMASILLA",
    "pts": 12,
    "pj": 8,
    "gf": 29,
    "gc": 26
+  },
+  {
+   "pos": 9,
+   "equipo": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
+   "pts": 12,
+   "pj": 8,
+   "gf": 35,
+   "gc": 34
   },
   {
    "pos": 10,
@@ -317,7 +317,10 @@
      "fecha": "2026-12-08",
      "hora": "21:00",
      "campo": "PABELLÓN DON BOSCO",
-     "goles": null
+     "goles": [
+      3,
+      6
+     ]
     }
    ]
   },
@@ -325,24 +328,10 @@
    "descansa": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
    "partidos": [
     {
-     "local": "C.D. F.S. CHILLON",
-     "visitante": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-     "fecha": "2026-12-12",
-     "hora": "",
-     "campo": "P.M. DE CHILLON"
-    },
-    {
-     "local": "FUTBOL SALA RENACER ARGAMASILLA",
-     "visitante": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-     "fecha": "2026-12-12",
-     "hora": "",
-     "campo": "P.M. DE ARGAMASILLA DE ALBA"
-    },
-    {
      "local": "ACEITES MORAL ORO F.S. \"B\"",
      "visitante": "FUTSAL CORRALEÑO",
-     "fecha": "2026-12-12",
-     "hora": "",
+     "fecha": "2026-12-11",
+     "hora": "21:30",
      "campo": "P.M. DE MORAL DE CALATRAVA"
     },
     {
@@ -367,11 +356,25 @@
      "campo": "P.M. DE PIEDRABUENA"
     },
     {
+     "local": "C.D. F.S. CHILLON",
+     "visitante": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
+     "fecha": "2026-12-12",
+     "hora": "19:30",
+     "campo": "P.M. DE CHILLON"
+    },
+    {
      "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "visitante": "F.S. PORZUNA",
      "fecha": "2026-12-12",
      "hora": "19:30",
      "campo": "P.M. DE TORRENUEVA"
+    },
+    {
+     "local": "FUTBOL SALA RENACER ARGAMASILLA",
+     "visitante": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
+     "fecha": "2026-12-13",
+     "hora": "13:00",
+     "campo": "P.M. DE ARGAMASILLA DE ALBA"
     }
    ]
   },
