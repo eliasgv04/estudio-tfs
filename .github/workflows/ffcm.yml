@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - herramientas/ffcm.mjs
+      - herramientas/actas.mjs
       - .github/workflows/ffcm.yml
 
 permissions:
@@ -50,8 +51,30 @@ jobs:
             data/ffcm-${{ matrix.equipo }}.json
             registro-${{ matrix.equipo }}.txt
 
+  # Actas del sénior (convocados y goleadores) para las estadísticas de los jugadores.
+  # Solo pide las de partidos ya jugados que aún no estén guardadas.
+  actas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Leer las actas
+        run: node herramientas/actas.mjs 2>&1 | tee registro-actas.txt; exit ${PIPESTATUS[0]}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actas
+          path: |
+            data/actas-senior.json
+            registro-actas.txt
+
   guardar:
-    needs: leer
+    needs: [leer, actas]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -66,10 +89,11 @@ jobs:
           for e in senior juvenil; do
             if [ -f "descargas/ffcm-$e/data/ffcm-$e.json" ]; then cp "descargas/ffcm-$e/data/ffcm-$e.json" data/; fi
           done
+          if [ -f descargas/actas/data/actas-senior.json ]; then cp descargas/actas/data/actas-senior.json data/; fi
           cat descargas/*/registro-*.txt > data/ffcm-registro.txt 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ffcm-*.json data/ffcm-registro.txt
+          git add data/ffcm-*.json data/actas-senior.json data/ffcm-registro.txt
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else

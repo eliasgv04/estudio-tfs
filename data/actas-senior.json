@@ -1,0 +1,615 @@
+{
+ "partidos": {
+  "1": {
+   "jornada": 1,
+   "acta": "607751",
+   "fecha": "2026-10-10",
+   "hora": "19:10",
+   "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+   "golesFavor": 6,
+   "golesContra": 5,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "16",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": true
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "428375",
+     "dorsal": "5",
+     "nombre": "MARTIN JUAN, PEDRO",
+     "titular": true
+    },
+    {
+     "id": "64523",
+     "dorsal": "13",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": false
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": false
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "23370789",
+     "dorsal": "20",
+     "nombre": "SIMON SIMON, CARLOS",
+     "titular": false
+    },
+    {
+     "id": "1255118",
+     "dorsal": "26",
+     "nombre": "ALCAIDE TARAZAGA, JAVIER",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 2,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 9,
+     "penalti": false
+    },
+    {
+     "id": "471017",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "minuto": 12,
+     "penalti": false
+    },
+    {
+     "id": "663203",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "minuto": 21,
+     "penalti": false
+    },
+    {
+     "id": "2150238",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "minuto": 27,
+     "penalti": false
+    },
+    {
+     "id": "471017",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "minuto": 32,
+     "penalti": false
+    }
+   ]
+  },
+  "2": {
+   "jornada": 2,
+   "acta": "607760",
+   "fecha": "2026-10-16",
+   "hora": "21:30",
+   "local": "C.D. F.S. CHILLON",
+   "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "golesFavor": 2,
+   "golesContra": 3,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "1",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": true
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": true
+    },
+    {
+     "id": "64523",
+     "dorsal": "12",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": false
+    },
+    {
+     "id": "428375",
+     "dorsal": "7",
+     "nombre": "MARTIN JUAN, PEDRO",
+     "titular": false
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "474523",
+     "dorsal": "23",
+     "nombre": "RUBIO CIORRAGA, ALBERTO",
+     "titular": false
+    },
+    {
+     "id": "1255118",
+     "dorsal": "26",
+     "nombre": "ALCAIDE TARAZAGA, JAVIER",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "2150238",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "minuto": 7,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 22,
+     "penalti": false
+    }
+   ]
+  },
+  "3": {
+   "jornada": 3,
+   "acta": "607768",
+   "fecha": "2026-10-24",
+   "hora": "19:10",
+   "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
+   "golesFavor": 4,
+   "golesContra": 2,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "1",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": true
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "64523",
+     "dorsal": "12",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": true
+    },
+    {
+     "id": "480717",
+     "dorsal": "6",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "titular": false
+    },
+    {
+     "id": "428375",
+     "dorsal": "7",
+     "nombre": "MARTIN JUAN, PEDRO",
+     "titular": false
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": false
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "474523",
+     "dorsal": "23",
+     "nombre": "RUBIO CIORRAGA, ALBERTO",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 3,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 18,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 24,
+     "penalti": false
+    },
+    {
+     "id": "1181875",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "minuto": 39,
+     "penalti": false
+    }
+   ]
+  },
+  "4": {
+   "jornada": 4,
+   "acta": "607777",
+   "fecha": "2026-10-31",
+   "hora": "19:00",
+   "local": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
+   "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "golesFavor": 3,
+   "golesContra": 1,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "1",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "480717",
+     "dorsal": "6",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "titular": true
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "64523",
+     "dorsal": "12",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "474523",
+     "dorsal": "23",
+     "nombre": "RUBIO CIORRAGA, ALBERTO",
+     "titular": false
+    },
+    {
+     "id": "1255118",
+     "dorsal": "26",
+     "nombre": "ALCAIDE TARAZAGA, JAVIER",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "480717",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "minuto": 12,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 38,
+     "penalti": false
+    },
+    {
+     "id": "480717",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "minuto": 39,
+     "penalti": false
+    }
+   ]
+  },
+  "5": {
+   "jornada": 5,
+   "acta": "607785",
+   "fecha": "2026-11-07",
+   "hora": "19:10",
+   "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
+   "golesFavor": 6,
+   "golesContra": 0,
+   "convocados": [
+    {
+     "id": "64523",
+     "dorsal": "12",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": true
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": true
+    },
+    {
+     "id": "469403",
+     "dorsal": "1",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": false
+    },
+    {
+     "id": "1851514",
+     "dorsal": "21",
+     "nombre": "CASTELLANOS SIMÓN, IGNACIO",
+     "titular": false
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": false
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": false
+    },
+    {
+     "id": "480717",
+     "dorsal": "6",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "474523",
+     "dorsal": "23",
+     "nombre": "RUBIO CIORRAGA, ALBERTO",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "2462230",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "minuto": 9,
+     "penalti": false
+    },
+    {
+     "id": "471017",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "minuto": 14,
+     "penalti": false
+    },
+    {
+     "id": "2462230",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "minuto": 24,
+     "penalti": false
+    },
+    {
+     "id": "469407",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "minuto": 26,
+     "penalti": false
+    },
+    {
+     "id": "2150238",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "minuto": 28,
+     "penalti": false
+    },
+    {
+     "id": "471017",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "minuto": 32,
+     "penalti": false
+    }
+   ]
+  }
+ },
+ "actualizado": "2026-12-11T09:42:08.326Z"
+}
