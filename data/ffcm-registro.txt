@@ -1,10 +1,3 @@
-actas: pendientes las jornadas 6,7,8,9
-  jornada 6 (2026-11-15): 14 convocados, 4-3 · CASTELLANOS SANTOS, BORJA 1, ROS CAÑAVERAS, MARC 1, GONZALEZ VALDEPEÑAS, ANTONIO 2
-  jornada 7: descansamos
-  jornada 8 (2026-11-28): 14 convocados, 4-4 · GONZALEZ VALDEPEÑAS, ANTONIO 2, TERCERO MORENO, JOSE VICENTE 1, VIVAR MARTIN, ADRIAN 1
-  jornada 9 (2026-12-05): 12 convocados, 5-2 · VIVAR MARTIN, ADRIAN 3, TERCERO MORENO, JOSE VICENTE 2
-  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 3 s
-  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 10 s
-  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 30 s
-juvenil: La FFCM devuelve páginas vacías (NFG_VisCalendario_Vis)
+actas: nada nuevo
+juvenil: 10 equipos, jornadas con partidos 4,5,6
 senior: 15 equipos, jornadas con partidos 9,10,11
