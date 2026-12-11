@@ -1,0 +1,23 @@
+{
+ "_nota": "Código de jugador de la FFCM (sale en el acta) -> nombre de la fila en EstadisticasFutsal.xlsx. Un nombre que no esté en el Excel se añade como fila nueva.",
+ "jugadores": {
+  "469403": "Jose Antonio",
+  "473803": "Carlos Jesus",
+  "21146": "Josevi",
+  "1181875": "Salva",
+  "428375": "Pedro Zipi",
+  "64523": "Carrasco",
+  "2150238": "Antonio",
+  "469407": "Adrian Vivar",
+  "2462230": "Victor Manuel",
+  "663203": "Guillermo Prieto",
+  "471017": "Marc",
+  "23370789": "Carlos Simón",
+  "1255118": "Javier Alcaide",
+  "471022": "Jesusillo",
+  "474523": "Alberto Rubio",
+  "480717": "Borja Castellanos",
+  "1851514": "Ignacio Castellanos",
+  "1316746": "Alvaro"
+ }
+}

@@ -53,7 +53,10 @@ jobs:
 
   # Actas del sénior (convocados y goleadores) para las estadísticas de los jugadores.
   # Solo pide las de partidos ya jugados que aún no estén guardadas.
+  # Va después de los otros: si coinciden a la vez, la FFCM corta a alguno.
   actas:
+    needs: leer
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
