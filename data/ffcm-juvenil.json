@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T09:55:24.943Z",
+ "actualizado": "2026-12-11T22:57:23.245Z",
  "jornadas": [
   {
    "n": 1,
@@ -78,10 +78,10 @@
   {
    "pos": 1,
    "equipo": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-   "pts": 12,
-   "pj": 4,
-   "gf": 36,
-   "gc": 15
+   "pts": 15,
+   "pj": 5,
+   "gf": 45,
+   "gc": 17
   },
   {
    "pos": 2,
@@ -93,6 +93,14 @@
   },
   {
    "pos": 3,
+   "equipo": "TRT TRAILER DAIMIEL FUTBOL SALA",
+   "pts": 9,
+   "pj": 5,
+   "gf": 16,
+   "gc": 17
+  },
+  {
+   "pos": 4,
    "equipo": "MOLINA CARPINEROS MORAL FS",
    "pts": 7,
    "pj": 4,
@@ -100,20 +108,12 @@
    "gc": 11
   },
   {
-   "pos": 4,
+   "pos": 5,
    "equipo": "TALLERES ARROYO MANZANARES FS JUVENIL",
    "pts": 6,
    "pj": 4,
    "gf": 18,
    "gc": 16
-  },
-  {
-   "pos": 5,
-   "equipo": "TRT TRAILER DAIMIEL FUTBOL SALA",
-   "pts": 6,
-   "pj": 4,
-   "gf": 14,
-   "gc": 17
   },
   {
    "pos": 6,
@@ -143,17 +143,17 @@
    "pos": 9,
    "equipo": "C.D. CARRIÓN DE CALATRAVA F.S.",
    "pts": 1,
-   "pj": 4,
+   "pj": 5,
    "gf": 12,
-   "gc": 23
+   "gc": 25
   },
   {
    "pos": 10,
    "equipo": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
    "pts": 0,
-   "pj": 4,
-   "gf": 10,
-   "gc": 28
+   "pj": 5,
+   "gf": 12,
+   "gc": 37
   }
  ],
  "partidos": {

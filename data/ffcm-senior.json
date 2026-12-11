@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T09:55:20.747Z",
+ "actualizado": "2026-12-11T22:57:25.734Z",
  "jornadas": [
   {
    "n": 1,
@@ -125,6 +125,14 @@
  "clasificacion": [
   {
    "pos": 1,
+   "equipo": "ACEITES MORAL ORO F.S. \"B\"",
+   "pts": 22,
+   "pj": 9,
+   "gf": 53,
+   "gc": 38
+  },
+  {
+   "pos": 2,
    "equipo": "VILLARRUBIA FS",
    "pts": 19,
    "pj": 8,
@@ -132,20 +140,12 @@
    "gc": 22
   },
   {
-   "pos": 2,
+   "pos": 3,
    "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
    "pts": 19,
    "pj": 8,
    "gf": 34,
    "gc": 20
-  },
-  {
-   "pos": 3,
-   "equipo": "ACEITES MORAL ORO F.S. \"B\"",
-   "pts": 19,
-   "pj": 8,
-   "gf": 44,
-   "gc": 35
   },
   {
    "pos": 4,
@@ -215,9 +215,9 @@
    "pos": 12,
    "equipo": "FUTSAL CORRALEÑO",
    "pts": 10,
-   "pj": 9,
-   "gf": 26,
-   "gc": 40
+   "pj": 10,
+   "gf": 29,
+   "gc": 49
   },
   {
    "pos": 13,
