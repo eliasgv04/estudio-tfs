@@ -51,7 +51,7 @@ jobs:
             data/ffcm-${{ matrix.equipo }}.json
             registro-${{ matrix.equipo }}.txt
 
-  # Actas del sénior (convocados y goleadores) para las estadísticas de los jugadores.
+  # Actas del sénior (convocados y goleadores) para la página de estadísticas de la app.
   # Solo pide las de partidos ya jugados que aún no estén guardadas.
   # Va después de los otros: si coinciden a la vez, la FFCM corta a alguno.
   actas:

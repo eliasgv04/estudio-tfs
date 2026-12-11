@@ -462,3 +462,42 @@ main.inicio { max-width: 980px; grid-template-columns: minmax(0, 1fr); gap: 34px
 
 /* Jornada: selector de qué imagen se ve, encima de la vista previa */
 .selector-imagen { max-width: 420px; margin: 0 auto 10px; }
+
+/* ---- Estadísticas ---- */
+.estadisticas { gap: 18px; }
+.estadisticas .cabecera { flex-wrap: wrap; }
+.estadisticas .cabecera .formato { flex: 1 1 100%; margin-left: 0; }
+.estadisticas .nota { margin: 0; color: var(--suave); font-size: 14px; }
+.tabla-estadisticas { width: 100%; border-collapse: collapse; font-size: 16px; }
+.tabla-estadisticas th {
+  text-align: left; font-weight: 400; color: var(--suave); font-size: 12px;
+  letter-spacing: 0.08em; text-transform: uppercase; padding: 0 8px 8px;
+  border-bottom: 1px solid var(--linea);
+}
+.tabla-estadisticas th button {
+  all: unset; cursor: pointer; letter-spacing: inherit; text-transform: inherit;
+}
+.tabla-estadisticas th button.activo { color: var(--amarillo); }
+.tabla-estadisticas th button.activo::after { content: " ▾"; }
+.tabla-estadisticas td { padding: 11px 8px; border-bottom: 1px solid var(--borde); }
+.tabla-estadisticas .pos { width: 1%; color: var(--suave); text-align: center; }
+.tabla-estadisticas .num { width: 1%; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tabla-estadisticas td.num { font-family: "Playfair Display", serif; font-size: 20px; color: var(--suave); }
+.tabla-estadisticas td.num.activo { color: var(--texto); }
+.tabla-estadisticas tbody tr:nth-child(-n+3) td.num.activo { color: var(--amarillo); }
+.etiqueta {
+  font-size: 11px; padding: 1px 6px; border-radius: 4px; vertical-align: middle;
+  background: var(--verde); color: #fff; text-transform: uppercase; letter-spacing: 0.05em;
+}
+.lista-partidos { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lista-partidos li { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 12px 14px; }
+.lista-partidos .cabeza { display: flex; align-items: baseline; gap: 10px; }
+.lista-partidos .jornada { color: var(--suave); font-size: 13px; white-space: nowrap; }
+.lista-partidos .rival { flex: 1; font-weight: 600; }
+.lista-partidos .marcador { font-family: "Playfair Display", serif; font-size: 22px; }
+.lista-partidos .victoria { color: #2ecc71; }
+.lista-partidos .derrota { color: #e86b5f; }
+.lista-partidos .empate { color: var(--amarillo); }
+.lista-partidos p { margin: 6px 0 0; font-size: 14px; }
+.lista-partidos p.suave { color: var(--suave); font-size: 12px; margin-top: 2px; }
+.lista-partidos .rival img { height: 22px; width: 22px; object-fit: contain; vertical-align: -5px; margin-right: 7px; }

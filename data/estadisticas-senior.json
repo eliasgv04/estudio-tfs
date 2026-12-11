@@ -1,0 +1,180 @@
+{
+ "_nota": "Totales históricos de cada jugador a fecha 'hasta'. La app les suma los partidos (convocatorias) y goles de las actas de data/actas-senior.json posteriores a esa fecha. 'ffcm': códigos de jugador de la FFCM que salen en las actas.",
+ "hasta": "2026-12-05",
+ "jugadores": [
+  {
+   "nombre": "Carrasco",
+   "partidos": 24,
+   "goles": 0,
+   "ffcm": [
+    "64523"
+   ]
+  },
+  {
+   "nombre": "Jose Antonio",
+   "partidos": 59,
+   "goles": 0,
+   "ffcm": [
+    "469403"
+   ]
+  },
+  {
+   "nombre": "Hector",
+   "partidos": 79,
+   "goles": 0,
+   "ffcm": []
+  },
+  {
+   "nombre": "Alvaro",
+   "partidos": 102,
+   "goles": 21,
+   "ffcm": [
+    "1316746"
+   ]
+  },
+  {
+   "nombre": "Angel",
+   "partidos": 13,
+   "goles": 3,
+   "ffcm": []
+  },
+  {
+   "nombre": "Josevi",
+   "partidos": 68,
+   "goles": 12,
+   "ffcm": [
+    "21146"
+   ]
+  },
+  {
+   "nombre": "Salva",
+   "partidos": 110,
+   "goles": 37,
+   "ffcm": [
+    "1181875"
+   ]
+  },
+  {
+   "nombre": "Carlos Jesus",
+   "partidos": 32,
+   "goles": 2,
+   "ffcm": [
+    "473803"
+   ]
+  },
+  {
+   "nombre": "Alberto Rubio",
+   "partidos": 40,
+   "goles": 2,
+   "ffcm": [
+    "474523"
+   ]
+  },
+  {
+   "nombre": "Marc",
+   "partidos": 105,
+   "goles": 72,
+   "ffcm": [
+    "471017"
+   ]
+  },
+  {
+   "nombre": "Ruben",
+   "partidos": 54,
+   "goles": 27,
+   "ffcm": []
+  },
+  {
+   "nombre": "Jesusillo",
+   "partidos": 34,
+   "goles": 3,
+   "ffcm": [
+    "471022"
+   ]
+  },
+  {
+   "nombre": "Antonio",
+   "partidos": 107,
+   "goles": 29,
+   "ffcm": [
+    "2150238"
+   ]
+  },
+  {
+   "nombre": "Albertako",
+   "partidos": 78,
+   "goles": 7,
+   "ffcm": []
+  },
+  {
+   "nombre": "Victor Manuel",
+   "partidos": 99,
+   "goles": 34,
+   "ffcm": [
+    "2462230"
+   ]
+  },
+  {
+   "nombre": "Rubén Gallego",
+   "partidos": 10,
+   "goles": 7,
+   "ffcm": []
+  },
+  {
+   "nombre": "Borja Castellanos",
+   "partidos": 5,
+   "goles": 3,
+   "ffcm": [
+    "480717"
+   ]
+  },
+  {
+   "nombre": "Guillermo Prieto",
+   "partidos": 8,
+   "goles": 1,
+   "ffcm": [
+    "663203"
+   ]
+  },
+  {
+   "nombre": "Adrian Vivar",
+   "partidos": 8,
+   "goles": 12,
+   "ffcm": [
+    "469407"
+   ]
+  },
+  {
+   "nombre": "Carlos Simón",
+   "partidos": 3,
+   "goles": 0,
+   "ffcm": [
+    "23370789"
+   ]
+  },
+  {
+   "nombre": "Javier Alcaide",
+   "partidos": 4,
+   "goles": 0,
+   "ffcm": [
+    "1255118"
+   ]
+  },
+  {
+   "nombre": "Pedro Zipi",
+   "partidos": 61,
+   "goles": 25,
+   "ffcm": [
+    "428375"
+   ]
+  },
+  {
+   "nombre": "Ignacio Castellanos",
+   "partidos": 2,
+   "goles": 0,
+   "ffcm": [
+    "1851514"
+   ]
+  }
+ ]
+}

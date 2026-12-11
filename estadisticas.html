@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="theme-color" content="#0b100c">
+  <link rel="icon" href="assets/club/favicon.png">
+  <link rel="apple-touch-icon" href="assets/club/icono-180.png">
+  <title>Estadísticas</title>
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main class="estadisticas">
+    <header class="cabecera">
+      <a href="./" class="volver"><img src="assets/club/escudo-blanco.png" alt=""><span>Inicio</span></a>
+      <h1 class="titulo-mixto"><em>las</em><b>ESTADÍSTICAS</b></h1>
+      <div class="formato" role="radiogroup" aria-label="Periodo">
+        <label><input type="radio" name="periodo" value="total" checked><span>Histórico</span></label>
+        <label><input type="radio" name="periodo" value="temporada"><span>Temporada</span></label>
+      </div>
+    </header>
+
+    <p class="nota" id="al-dia">Cargando…</p>
+
+    <table class="tabla-estadisticas">
+      <thead>
+        <tr>
+          <th class="pos">#</th>
+          <th>Jugador</th>
+          <th class="num"><button type="button" data-orden="partidos">Partidos</button></th>
+          <th class="num"><button type="button" data-orden="goles">Goles</button></th>
+        </tr>
+      </thead>
+      <tbody id="filas"></tbody>
+    </table>
+
+    <section class="grupo">
+      <h2><em>los</em> PARTIDOS <small>sénior · temporada 26-27</small></h2>
+      <ol class="lista-partidos" id="partidos"></ol>
+    </section>
+  </main>
+
+  <script src="js/estadisticas.js"></script>
+</body>
+</html>

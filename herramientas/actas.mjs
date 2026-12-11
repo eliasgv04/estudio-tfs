@@ -1,6 +1,6 @@
 /* Lee de la FFCM las actas de los partidos ya jugados del sénior: convocados (titulares y
    suplentes) y goleadores. Lo guarda en data/actas-senior.json, que usa
-   herramientas/estadisticas.py para ir sumando partidos y goles en el Excel del club.
+   la página de estadísticas de la app (estadisticas.html) para ir sumando partidos y goles.
 
    Solo se piden las actas que aún no están guardadas, así que normalmente son una o dos
    consultas por semana. Del acta solo se leen nombres y códigos de jugador, que la FFCM
