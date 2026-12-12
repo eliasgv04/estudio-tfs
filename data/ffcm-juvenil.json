@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:57:23.245Z",
+ "actualizado": "2026-12-12T21:41:41.146Z",
  "jornadas": [
   {
    "n": 1,
@@ -93,6 +93,14 @@
   },
   {
    "pos": 3,
+   "equipo": "TALLERES ARROYO MANZANARES FS JUVENIL",
+   "pts": 9,
+   "pj": 5,
+   "gf": 26,
+   "gc": 17
+  },
+  {
+   "pos": 4,
    "equipo": "TRT TRAILER DAIMIEL FUTBOL SALA",
    "pts": 9,
    "pj": 5,
@@ -100,7 +108,7 @@
    "gc": 17
   },
   {
-   "pos": 4,
+   "pos": 5,
    "equipo": "MOLINA CARPINEROS MORAL FS",
    "pts": 7,
    "pj": 4,
@@ -108,36 +116,28 @@
    "gc": 11
   },
   {
-   "pos": 5,
-   "equipo": "TALLERES ARROYO MANZANARES FS JUVENIL",
-   "pts": 6,
-   "pj": 4,
-   "gf": 18,
-   "gc": 16
-  },
-  {
    "pos": 6,
-   "equipo": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+   "equipo": "FUTSAL CORRALEÑO",
    "pts": 6,
-   "pj": 4,
-   "gf": 18,
-   "gc": 21
+   "pj": 5,
+   "gf": 21,
+   "gc": 27
   },
   {
    "pos": 7,
    "equipo": "MIGUELTURRA F.S.",
    "pts": 6,
-   "pj": 4,
-   "gf": 13,
-   "gc": 17
+   "pj": 5,
+   "gf": 19,
+   "gc": 26
   },
   {
    "pos": 8,
-   "equipo": "FUTSAL CORRALEÑO",
-   "pts": 3,
-   "pj": 4,
-   "gf": 12,
-   "gc": 21
+   "equipo": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+   "pts": 6,
+   "pj": 5,
+   "gf": 19,
+   "gc": 29
   },
   {
    "pos": 9,
@@ -225,35 +225,52 @@
      "visitante": "TRT TRAILER DAIMIEL FUTBOL SALA",
      "fecha": "2026-12-11",
      "hora": "21:00",
-     "campo": "P.M. DE CARRION DE CALATRAVA"
+     "campo": "P.M. DE CARRION DE CALATRAVA",
+     "goles": [
+      0,
+      2
+     ]
     },
     {
      "local": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
      "visitante": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
      "fecha": "2026-12-11",
      "hora": "21:30",
-     "campo": "P.M. ANTONIO SERRANO"
+     "campo": "P.M. ANTONIO SERRANO",
+     "goles": [
+      9,
+      2
+     ]
     },
     {
      "local": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
      "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
      "fecha": "2026-12-12",
      "hora": "19:00",
-     "campo": "P.M. DE MEMBRILLA"
+     "campo": "P.M. DE MEMBRILLA",
+     "goles": [
+      1,
+      8
+     ]
     },
     {
      "local": "MIGUELTURRA F.S.",
      "visitante": "FUTSAL CORRALEÑO",
      "fecha": "2026-12-12",
      "hora": "19:00",
-     "campo": "P.M. DE MIGUELTURRA"
+     "campo": "P.M. DE MIGUELTURRA",
+     "goles": [
+      6,
+      9
+     ]
     },
     {
      "local": "MOLINA CARPINEROS MORAL FS",
      "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "fecha": "2026-12-13",
      "hora": "16:15",
-     "campo": "P.M. DE MORAL DE CALATRAVA"
+     "campo": "P.M. DE MORAL DE CALATRAVA",
+     "goles": null
     }
    ]
   },
