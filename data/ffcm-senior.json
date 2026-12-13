@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:41:41.260Z",
+ "actualizado": "2026-12-13T20:59:13.787Z",
  "jornadas": [
   {
    "n": 1,
@@ -174,18 +174,18 @@
   {
    "pos": 7,
    "equipo": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-   "pts": 12,
-   "pj": 8,
-   "gf": 38,
-   "gc": 29
+   "pts": 13,
+   "pj": 9,
+   "gf": 39,
+   "gc": 30
   },
   {
    "pos": 8,
    "equipo": "FUTBOL SALA RENACER ARGAMASILLA",
-   "pts": 12,
-   "pj": 8,
-   "gf": 29,
-   "gc": 26
+   "pts": 13,
+   "pj": 9,
+   "gf": 30,
+   "gc": 27
   },
   {
    "pos": 9,
@@ -245,85 +245,6 @@
   }
  ],
  "partidos": {
-  "9": {
-   "descansa": "ACEITES MORAL ORO F.S. \"B\"",
-   "partidos": [
-    {
-     "local": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
-     "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
-     "fecha": "2026-12-04",
-     "hora": "21:15",
-     "campo": "P.M. DE DAIMIEL",
-     "goles": [
-      1,
-      9
-     ]
-    },
-    {
-     "local": "C.D. SAN CARLOS DEL VALLE",
-     "visitante": "C.D. F.S. CHILLON",
-     "fecha": "2026-12-05",
-     "hora": "19:00",
-     "campo": "PABELLON MANOLO EL DEL BOMBO",
-     "goles": [
-      8,
-      1
-     ]
-    },
-    {
-     "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-     "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
-     "fecha": "2026-12-05",
-     "hora": "19:00",
-     "campo": "P.M. ANTONIO RIVILLA",
-     "goles": null
-    },
-    {
-     "local": "FUTSAL CORRALEÑO",
-     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
-     "fecha": "2026-12-05",
-     "hora": "20:00",
-     "campo": "PABELLON JUAN DE DIOS ROMAN",
-     "goles": [
-      2,
-      5
-     ]
-    },
-    {
-     "local": "VILLARRUBIA FS",
-     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
-     "fecha": "2026-12-06",
-     "hora": "12:00",
-     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS",
-     "goles": [
-      5,
-      0
-     ]
-    },
-    {
-     "local": "F.S. PORZUNA",
-     "visitante": "FUTBOL SALA RENACER ARGAMASILLA",
-     "fecha": "2026-12-06",
-     "hora": "12:30",
-     "campo": "P.M. DE PORZUNA",
-     "goles": [
-      7,
-      4
-     ]
-    },
-    {
-     "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-     "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-     "fecha": "2026-12-08",
-     "hora": "21:00",
-     "campo": "PABELLÓN DON BOSCO",
-     "goles": [
-      3,
-      6
-     ]
-    }
-   ]
-  },
   "10": {
    "descansa": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
    "partidos": [
@@ -399,7 +320,10 @@
      "fecha": "2026-12-13",
      "hora": "13:00",
      "campo": "P.M. DE ARGAMASILLA DE ALBA",
-     "goles": null
+     "goles": [
+      1,
+      1
+     ]
     }
    ]
   },
@@ -454,6 +378,60 @@
      "fecha": "2026-12-19",
      "hora": "",
      "campo": "P.M. DE PORZUNA"
+    }
+   ]
+  },
+  "12": {
+   "descansa": "C.D. F.S. CHILLON",
+   "partidos": [
+    {
+     "local": "CONSTR. NACO F.S. PIEDRABUENA",
+     "visitante": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. DE PIEDRABUENA"
+    },
+    {
+     "local": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
+     "visitante": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. ANTONIO RIVILLA"
+    },
+    {
+     "local": "C.D. CARRIÓN DE CALATRAVA F.S.",
+     "visitante": "C.D. SAN CARLOS DEL VALLE",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. DE CARRION DE CALATRAVA"
+    },
+    {
+     "local": "FUTBOL SALA RENACER ARGAMASILLA",
+     "visitante": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. DE ARGAMASILLA DE ALBA"
+    },
+    {
+     "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "visitante": "VILLARRUBIA FS",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. DE TORRENUEVA"
+    },
+    {
+     "local": "ACEITES MORAL ORO F.S. \"B\"",
+     "visitante": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "P.M. DE MORAL DE CALATRAVA"
+    },
+    {
+     "local": "FUTSAL CORRALEÑO",
+     "visitante": "F.S. PORZUNA",
+     "fecha": "2027-01-09",
+     "hora": "",
+     "campo": "PABELLON JUAN DE DIOS ROMAN"
     }
    ]
   }
