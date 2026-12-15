@@ -1,3 +1,7 @@
-actas: nada nuevo
+actas: pendientes las jornadas 10
+  jornada 10 (2026-12-12): 13 convocados, 4-3 · CASTELLANOS SANTOS, BORJA 1, VIVAR MARTIN, SALVADOR 1, ROS CAÑAVERAS, MARC 1, GONZALEZ VALDEPEÑAS, ANTONIO 1
 juvenil: 10 equipos, jornadas con partidos 5,6,7
-senior: 15 equipos, jornadas con partidos 10,11,12
+  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 3 s
+  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 10 s
+  respuesta vacía en NFG_VisCalendario_Vis: sesión nueva y reintento en 30 s
+senior: La FFCM devuelve páginas vacías (NFG_VisCalendario_Vis)

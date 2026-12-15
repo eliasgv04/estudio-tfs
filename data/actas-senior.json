@@ -973,7 +973,123 @@
      "penalti": false
     }
    ]
+  },
+  "10": {
+   "jornada": 10,
+   "acta": "607825",
+   "fecha": "2026-12-12",
+   "hora": "19:30",
+   "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "visitante": "F.S. PORZUNA",
+   "golesFavor": 4,
+   "golesContra": 3,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "1",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "1316746",
+     "dorsal": "8",
+     "nombre": "LEON GRANADOS, ALVARO",
+     "titular": true
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": true
+    },
+    {
+     "id": "64523",
+     "dorsal": "12",
+     "nombre": "BRAVO CARRASCO, RUBEN",
+     "titular": false
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": false
+    },
+    {
+     "id": "480717",
+     "dorsal": "6",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "23370789",
+     "dorsal": "26",
+     "nombre": "SIMON SIMON, CARLOS",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "480717",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "minuto": 6,
+     "penalti": false
+    },
+    {
+     "id": "1181875",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "minuto": 33,
+     "penalti": false
+    },
+    {
+     "id": "471017",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "minuto": 37,
+     "penalti": false
+    },
+    {
+     "id": "2150238",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "minuto": 39,
+     "penalti": false
+    }
+   ]
   }
  },
- "actualizado": "2026-12-11T09:45:02.489Z"
+ "actualizado": "2026-12-15T00:47:33.858Z"
 }

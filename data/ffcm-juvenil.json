@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T20:59:13.128Z",
+ "actualizado": "2026-12-15T00:46:35.418Z",
  "jornadas": [
   {
    "n": 1,
@@ -221,39 +221,39 @@
    "descansa": null,
    "partidos": [
     {
-     "local": "TRT TRAILER DAIMIEL FUTBOL SALA",
-     "visitante": "MIGUELTURRA F.S.",
-     "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "P.M. DE DAIMIEL"
+     "local": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
+     "visitante": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+     "fecha": "2026-12-18",
+     "hora": "19:45",
+     "campo": "P.M. ANTONIO RIVILLA"
     },
     {
      "local": "TALLERES ARROYO MANZANARES FS JUVENIL",
      "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
-     "fecha": "2026-12-19",
-     "hora": "",
+     "fecha": "2026-12-18",
+     "hora": "20:30",
      "campo": "MANZANARES ARENA"
-    },
-    {
-     "local": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
-     "visitante": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
-     "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "P.M. ANTONIO RIVILLA"
     },
     {
      "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "visitante": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-     "fecha": "2026-12-19",
-     "hora": "",
+     "fecha": "2026-12-18",
+     "hora": "20:30",
      "campo": "P.M. DE TORRENUEVA"
     },
     {
      "local": "FUTSAL CORRALEÑO",
      "visitante": "MOLINA CARPINEROS MORAL FS",
-     "fecha": "2026-12-19",
-     "hora": "",
+     "fecha": "2026-12-18",
+     "hora": "21:00",
      "campo": "PABELLON JUAN DE DIOS ROMAN"
+    },
+    {
+     "local": "TRT TRAILER DAIMIEL FUTBOL SALA",
+     "visitante": "MIGUELTURRA F.S.",
+     "fecha": "2026-12-19",
+     "hora": "19:30",
+     "campo": "P.M. DE DAIMIEL"
     }
    ]
   },
