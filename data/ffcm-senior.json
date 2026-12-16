@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T20:59:13.787Z",
+ "actualizado": "2026-12-16T01:58:20.248Z",
  "jornadas": [
   {
    "n": 1,
@@ -331,53 +331,53 @@
    "descansa": "FUTSAL CORRALEÑO",
    "partidos": [
     {
-     "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-     "visitante": "C.D. F.S. CHILLON",
+     "local": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
+     "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
      "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
+     "hora": "17:00",
+     "campo": "P.M. DE DAIMIEL"
     },
     {
      "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
      "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
      "fecha": "2026-12-19",
-     "hora": "",
+     "hora": "18:30",
      "campo": "PABELLON REY FELIPE"
-    },
-    {
-     "local": "C.D. SAN CARLOS DEL VALLE",
-     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
-     "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "PABELLON MANOLO EL DEL BOMBO"
-    },
-    {
-     "local": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
-     "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
-     "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "P.M. DE DAIMIEL"
     },
     {
      "local": "VILLARRUBIA FS",
      "visitante": "FUTBOL SALA RENACER ARGAMASILLA",
      "fecha": "2026-12-19",
-     "hora": "",
+     "hora": "18:30",
      "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
     },
     {
-     "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "local": "C.D. SAN CARLOS DEL VALLE",
+     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
      "fecha": "2026-12-19",
-     "hora": "",
-     "campo": "P.M. ANTONIO RIVILLA"
+     "hora": "19:00",
+     "campo": "PABELLON MANOLO EL DEL BOMBO"
     },
     {
      "local": "F.S. PORZUNA",
      "visitante": "ACEITES MORAL ORO F.S. \"B\"",
      "fecha": "2026-12-19",
-     "hora": "",
+     "hora": "19:00",
      "campo": "P.M. DE PORZUNA"
+    },
+    {
+     "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+     "visitante": "C.D. F.S. CHILLON",
+     "fecha": "2026-12-19",
+     "hora": "19:15",
+     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
+    },
+    {
+     "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
+     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "fecha": "2026-12-19",
+     "hora": "19:15",
+     "campo": "P.M. ANTONIO RIVILLA"
     }
    ]
   },
