@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:46:30.394Z",
+ "actualizado": "2026-12-17T12:30:39.395Z",
  "jornadas": [
   {
    "n": 1,
@@ -366,18 +366,18 @@
      "campo": "P.M. DE PORZUNA"
     },
     {
-     "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-     "visitante": "C.D. F.S. CHILLON",
-     "fecha": "2026-12-19",
-     "hora": "19:15",
-     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
-    },
-    {
      "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
      "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "fecha": "2026-12-19",
      "hora": "19:15",
      "campo": "P.M. ANTONIO RIVILLA"
+    },
+    {
+     "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+     "visitante": "C.D. F.S. CHILLON",
+     "fecha": "2026-12-19",
+     "hora": "19:30",
+     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
     }
    ]
   },
