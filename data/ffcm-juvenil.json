@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:05:32.447Z",
+ "actualizado": "2026-12-19T11:35:27.539Z",
  "jornadas": [
   {
    "n": 1,
@@ -78,34 +78,34 @@
   {
    "pos": 1,
    "equipo": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-   "pts": 15,
-   "pj": 5,
-   "gf": 45,
+   "pts": 18,
+   "pj": 6,
+   "gf": 46,
    "gc": 17
   },
   {
    "pos": 2,
-   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
-   "pts": 12,
-   "pj": 5,
-   "gf": 21,
-   "gc": 6
+   "equipo": "MOLINA CARPINEROS MORAL FS",
+   "pts": 13,
+   "pj": 6,
+   "gf": 29,
+   "gc": 15
   },
   {
    "pos": 3,
-   "equipo": "MOLINA CARPINEROS MORAL FS",
-   "pts": 10,
-   "pj": 5,
-   "gf": 22,
-   "gc": 12
+   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "pts": 12,
+   "pj": 6,
+   "gf": 21,
+   "gc": 7
   },
   {
    "pos": 4,
    "equipo": "TALLERES ARROYO MANZANARES FS JUVENIL",
-   "pts": 9,
-   "pj": 5,
-   "gf": 26,
-   "gc": 17
+   "pts": 12,
+   "pj": 6,
+   "gf": 38,
+   "gc": 19
   },
   {
    "pos": 5,
@@ -117,14 +117,6 @@
   },
   {
    "pos": 6,
-   "equipo": "FUTSAL CORRALEÑO",
-   "pts": 6,
-   "pj": 5,
-   "gf": 21,
-   "gc": 27
-  },
-  {
-   "pos": 7,
    "equipo": "MIGUELTURRA F.S.",
    "pts": 6,
    "pj": 5,
@@ -132,28 +124,36 @@
    "gc": 26
   },
   {
-   "pos": 8,
+   "pos": 7,
    "equipo": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+   "pts": 7,
+   "pj": 6,
+   "gf": 23,
+   "gc": 33
+  },
+  {
+   "pos": 8,
+   "equipo": "FUTSAL CORRALEÑO",
    "pts": 6,
-   "pj": 5,
-   "gf": 19,
-   "gc": 29
+   "pj": 6,
+   "gf": 24,
+   "gc": 34
   },
   {
    "pos": 9,
    "equipo": "C.D. CARRIÓN DE CALATRAVA F.S.",
    "pts": 1,
-   "pj": 5,
-   "gf": 12,
-   "gc": 25
+   "pj": 6,
+   "gf": 14,
+   "gc": 37
   },
   {
    "pos": 10,
    "equipo": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
-   "pts": 0,
-   "pj": 5,
-   "gf": 12,
-   "gc": 37
+   "pts": 1,
+   "pj": 6,
+   "gf": 16,
+   "gc": 41
   }
  ],
  "partidos": {
@@ -225,35 +225,52 @@
      "visitante": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
      "fecha": "2026-12-18",
      "hora": "19:45",
-     "campo": "P.M. ANTONIO RIVILLA"
+     "campo": "P.M. ANTONIO RIVILLA",
+     "goles": [
+      4,
+      4
+     ]
     },
     {
      "local": "TALLERES ARROYO MANZANARES FS JUVENIL",
      "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
      "fecha": "2026-12-18",
      "hora": "20:30",
-     "campo": "MANZANARES ARENA"
+     "campo": "MANZANARES ARENA",
+     "goles": [
+      12,
+      2
+     ]
     },
     {
      "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "visitante": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
      "fecha": "2026-12-18",
      "hora": "20:30",
-     "campo": "P.M. DE TORRENUEVA"
+     "campo": "P.M. DE TORRENUEVA",
+     "goles": [
+      0,
+      1
+     ]
     },
     {
      "local": "FUTSAL CORRALEÑO",
      "visitante": "MOLINA CARPINEROS MORAL FS",
      "fecha": "2026-12-18",
      "hora": "21:00",
-     "campo": "PABELLON JUAN DE DIOS ROMAN"
+     "campo": "PABELLON JUAN DE DIOS ROMAN",
+     "goles": [
+      3,
+      7
+     ]
     },
     {
      "local": "TRT TRAILER DAIMIEL FUTBOL SALA",
      "visitante": "MIGUELTURRA F.S.",
      "fecha": "2026-12-19",
      "hora": "19:30",
-     "campo": "P.M. DE DAIMIEL"
+     "campo": "P.M. DE DAIMIEL",
+     "goles": null
     }
    ]
   },
