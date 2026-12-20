@@ -181,14 +181,24 @@ const Clasificacion = (() => {
 
   /* ---------- Texto y FFCM ---------- */
 
+  // En el texto, el mismo punto que en la imagen y, debajo, qué significa cada color
+  // (solo los que salen en la tabla).
+  const EMOJI = { "#2ecc71": "🟢", "#f39c12": "🟠" };
+  const LEYENDA = { "🟢": "🟢 Ascenso", "🟠": "🟠 Promoción de ascenso" };
+
   function texto() {
-    return estado.filas.map((f, i) => {
+    const usados = new Set();
+    const lineas = estado.filas.map((f, i) => {
       const pos = Number(estado.primeraPosicion) + i;
       const nombre = f.equipo === NUESTRO ? `{f:${Textos.nuestro()}}` : f.nombre.trim();
       if (!nombre) return "";
       const pts = String(f.puntos) !== "" ? ` · ${f.puntos} pts` : "";
-      return `${pos}. ${nombre}${pts}`;
+      const punto = EMOJI[ASCENSOS[estado.equipo]?.[pos]];
+      if (punto) usados.add(punto);
+      return `${punto ? punto + " " : ""}${pos}. ${nombre}${pts}`;
     });
+    if (usados.size) lineas.push([...usados].map((e) => LEYENDA[e]).join("  ·  "));
+    return lineas;
   }
 
   // Los 5 equipos alrededor de nosotros en la clasificación de la FFCM. Antes de la primera
