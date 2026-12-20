@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:35:27.539Z",
+ "actualizado": "2026-12-20T11:43:37.479Z",
  "jornadas": [
   {
    "n": 1,
@@ -93,14 +93,6 @@
   },
   {
    "pos": 3,
-   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
-   "pts": 12,
-   "pj": 6,
-   "gf": 21,
-   "gc": 7
-  },
-  {
-   "pos": 4,
    "equipo": "TALLERES ARROYO MANZANARES FS JUVENIL",
    "pts": 12,
    "pj": 6,
@@ -108,23 +100,23 @@
    "gc": 19
   },
   {
+   "pos": 4,
+   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "pts": 12,
+   "pj": 6,
+   "gf": 21,
+   "gc": 7
+  },
+  {
    "pos": 5,
    "equipo": "TRT TRAILER DAIMIEL FUTBOL SALA",
-   "pts": 9,
-   "pj": 5,
-   "gf": 16,
+   "pts": 12,
+   "pj": 6,
+   "gf": 20,
    "gc": 17
   },
   {
    "pos": 6,
-   "equipo": "MIGUELTURRA F.S.",
-   "pts": 6,
-   "pj": 5,
-   "gf": 19,
-   "gc": 26
-  },
-  {
-   "pos": 7,
    "equipo": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
    "pts": 7,
    "pj": 6,
@@ -132,12 +124,20 @@
    "gc": 33
   },
   {
-   "pos": 8,
+   "pos": 7,
    "equipo": "FUTSAL CORRALEÑO",
    "pts": 6,
    "pj": 6,
    "gf": 24,
    "gc": 34
+  },
+  {
+   "pos": 8,
+   "equipo": "MIGUELTURRA F.S.",
+   "pts": 6,
+   "pj": 6,
+   "gf": 19,
+   "gc": 30
   },
   {
    "pos": 9,
@@ -157,66 +157,6 @@
   }
  ],
  "partidos": {
-  "5": {
-   "descansa": null,
-   "partidos": [
-    {
-     "local": "C.D. CARRIÓN DE CALATRAVA F.S.",
-     "visitante": "TRT TRAILER DAIMIEL FUTBOL SALA",
-     "fecha": "2026-12-11",
-     "hora": "21:00",
-     "campo": "P.M. DE CARRION DE CALATRAVA",
-     "goles": [
-      0,
-      2
-     ]
-    },
-    {
-     "local": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-     "visitante": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
-     "fecha": "2026-12-11",
-     "hora": "21:30",
-     "campo": "P.M. ANTONIO SERRANO",
-     "goles": [
-      9,
-      2
-     ]
-    },
-    {
-     "local": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
-     "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
-     "fecha": "2026-12-12",
-     "hora": "19:00",
-     "campo": "P.M. DE MEMBRILLA",
-     "goles": [
-      1,
-      8
-     ]
-    },
-    {
-     "local": "MIGUELTURRA F.S.",
-     "visitante": "FUTSAL CORRALEÑO",
-     "fecha": "2026-12-12",
-     "hora": "19:00",
-     "campo": "P.M. DE MIGUELTURRA",
-     "goles": [
-      6,
-      9
-     ]
-    },
-    {
-     "local": "MOLINA CARPINEROS MORAL FS",
-     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
-     "fecha": "2026-12-13",
-     "hora": "16:15",
-     "campo": "P.M. DE MORAL DE CALATRAVA",
-     "goles": [
-      4,
-      1
-     ]
-    }
-   ]
-  },
   "6": {
    "descansa": null,
    "partidos": [
@@ -270,7 +210,10 @@
      "fecha": "2026-12-19",
      "hora": "19:30",
      "campo": "P.M. DE DAIMIEL",
-     "goles": null
+     "goles": [
+      4,
+      0
+     ]
     }
    ]
   },
@@ -311,6 +254,46 @@
      "fecha": "2027-01-16",
      "hora": "",
      "campo": "P.M. DE MIGUELTURRA"
+    }
+   ]
+  },
+  "8": {
+   "descansa": null,
+   "partidos": [
+    {
+     "local": "MIGUELTURRA F.S.",
+     "visitante": "TALLERES ARROYO MANZANARES FS JUVENIL",
+     "fecha": "2027-01-23",
+     "hora": "",
+     "campo": "P.M. DE MIGUELTURRA"
+    },
+    {
+     "local": "C.D. CIUDAD DE PUERTOLLANO - TALLERES Y GRUAS DEGOBA",
+     "visitante": "TRT TRAILER DAIMIEL FUTBOL SALA",
+     "fecha": "2027-01-23",
+     "hora": "",
+     "campo": "P.M. ANTONIO RIVILLA"
+    },
+    {
+     "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
+     "fecha": "2027-01-23",
+     "hora": "",
+     "campo": "P.M. DE TORRENUEVA"
+    },
+    {
+     "local": "FUTSAL CORRALEÑO",
+     "visitante": "CLUB DEPORTIVO MEMBRILLA FUTBOL SALA",
+     "fecha": "2027-01-23",
+     "hora": "",
+     "campo": "PABELLON JUAN DE DIOS ROMAN"
+    },
+    {
+     "local": "MOLINA CARPINEROS MORAL FS",
+     "visitante": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
+     "fecha": "2027-01-23",
+     "hora": "",
+     "campo": "P.M. DE MORAL DE CALATRAVA"
     }
    ]
   }

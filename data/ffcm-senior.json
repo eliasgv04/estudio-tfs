@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:35:37.714Z",
+ "actualizado": "2026-12-20T11:43:39.371Z",
  "jornadas": [
   {
    "n": 1,
@@ -126,90 +126,90 @@
   {
    "pos": 1,
    "equipo": "VILLARRUBIA FS",
-   "pts": 22,
-   "pj": 9,
-   "gf": 51,
+   "pts": 25,
+   "pj": 10,
+   "gf": 55,
    "gc": 23
   },
   {
    "pos": 2,
-   "equipo": "ACEITES MORAL ORO F.S. \"B\"",
-   "pts": 22,
-   "pj": 9,
-   "gf": 53,
-   "gc": 38
+   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "pts": 25,
+   "pj": 10,
+   "gf": 41,
+   "gc": 24
   },
   {
    "pos": 3,
-   "equipo": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "equipo": "ACEITES MORAL ORO F.S. \"B\"",
    "pts": 22,
-   "pj": 9,
-   "gf": 38,
-   "gc": 23
+   "pj": 10,
+   "gf": 55,
+   "gc": 42
   },
   {
    "pos": 4,
    "equipo": "CONSTR. NACO F.S. PIEDRABUENA",
    "pts": 24,
-   "pj": 10,
-   "gf": 52,
-   "gc": 27
+   "pj": 11,
+   "gf": 53,
+   "gc": 35
   },
   {
    "pos": 5,
    "equipo": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-   "pts": 18,
-   "pj": 9,
-   "gf": 51,
-   "gc": 39
+   "pts": 21,
+   "pj": 10,
+   "gf": 56,
+   "gc": 43
   },
   {
    "pos": 6,
    "equipo": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-   "pts": 15,
-   "pj": 9,
-   "gf": 40,
-   "gc": 38
+   "pts": 18,
+   "pj": 10,
+   "gf": 48,
+   "gc": 39
   },
   {
    "pos": 7,
-   "equipo": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-   "pts": 13,
-   "pj": 9,
-   "gf": 39,
-   "gc": 30
-  },
-  {
-   "pos": 8,
-   "equipo": "FUTBOL SALA RENACER ARGAMASILLA",
-   "pts": 13,
-   "pj": 9,
-   "gf": 30,
-   "gc": 27
-  },
-  {
-   "pos": 9,
    "equipo": "C.D. SAN CARLOS DEL VALLE",
-   "pts": 13,
-   "pj": 9,
-   "gf": 36,
+   "pts": 16,
+   "pj": 10,
+   "gf": 39,
    "gc": 34
   },
   {
-   "pos": 10,
-   "equipo": "C.D. F.S. CHILLON",
+   "pos": 8,
+   "equipo": "F.S. PORZUNA",
+   "pts": 15,
+   "pj": 11,
+   "gf": 45,
+   "gc": 42
+  },
+  {
+   "pos": 9,
+   "equipo": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
    "pts": 13,
    "pj": 10,
-   "gf": 36,
-   "gc": 37
+   "gf": 40,
+   "gc": 33
+  },
+  {
+   "pos": 10,
+   "equipo": "FUTBOL SALA RENACER ARGAMASILLA",
+   "pts": 13,
+   "pj": 10,
+   "gf": 30,
+   "gc": 31
   },
   {
    "pos": 11,
-   "equipo": "F.S. PORZUNA",
-   "pts": 12,
-   "pj": 10,
-   "gf": 41,
-   "gc": 40
+   "equipo": "C.D. F.S. CHILLON",
+   "pts": 13,
+   "pj": 11,
+   "gf": 40,
+   "gc": 42
   },
   {
    "pos": 12,
@@ -223,110 +223,28 @@
    "pos": 13,
    "equipo": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
    "pts": 6,
-   "pj": 9,
+   "pj": 10,
    "gf": 25,
-   "gc": 41
+   "gc": 44
   },
   {
    "pos": 14,
    "equipo": "C.D. CARRIÓN DE CALATRAVA F.S.",
-   "pts": 0,
-   "pj": 8,
-   "gf": 16,
-   "gc": 42
+   "pts": 3,
+   "pj": 9,
+   "gf": 21,
+   "gc": 45
   },
   {
    "pos": 15,
    "equipo": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
    "pts": 0,
-   "pj": 9,
-   "gf": 16,
-   "gc": 65
+   "pj": 10,
+   "gf": 19,
+   "gc": 70
   }
  ],
  "partidos": {
-  "10": {
-   "descansa": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
-   "partidos": [
-    {
-     "local": "ACEITES MORAL ORO F.S. \"B\"",
-     "visitante": "FUTSAL CORRALEÑO",
-     "fecha": "2026-12-11",
-     "hora": "21:30",
-     "campo": "P.M. DE MORAL DE CALATRAVA",
-     "goles": [
-      9,
-      3
-     ]
-    },
-    {
-     "local": "C.D. CARRIÓN DE CALATRAVA F.S.",
-     "visitante": "VILLARRUBIA FS",
-     "fecha": "2026-12-12",
-     "hora": "16:30",
-     "campo": "P.M. DE CARRION DE CALATRAVA",
-     "goles": [
-      1,
-      4
-     ]
-    },
-    {
-     "local": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
-     "visitante": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
-     "fecha": "2026-12-12",
-     "hora": "18:00",
-     "campo": "P.M. ANTONIO RIVILLA",
-     "goles": [
-      9,
-      3
-     ]
-    },
-    {
-     "local": "CONSTR. NACO F.S. PIEDRABUENA",
-     "visitante": "C.D. SAN CARLOS DEL VALLE",
-     "fecha": "2026-12-12",
-     "hora": "19:00",
-     "campo": "P.M. DE PIEDRABUENA",
-     "goles": [
-      6,
-      4
-     ]
-    },
-    {
-     "local": "C.D. F.S. CHILLON",
-     "visitante": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
-     "fecha": "2026-12-12",
-     "hora": "19:30",
-     "campo": "P.M. DE CHILLON",
-     "goles": [
-      4,
-      5
-     ]
-    },
-    {
-     "local": "CONFECCIONES CARCONGA TORRENUEVA FS",
-     "visitante": "F.S. PORZUNA",
-     "fecha": "2026-12-12",
-     "hora": "19:30",
-     "campo": "P.M. DE TORRENUEVA",
-     "goles": [
-      4,
-      3
-     ]
-    },
-    {
-     "local": "FUTBOL SALA RENACER ARGAMASILLA",
-     "visitante": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
-     "fecha": "2026-12-13",
-     "hora": "13:00",
-     "campo": "P.M. DE ARGAMASILLA DE ALBA",
-     "goles": [
-      1,
-      1
-     ]
-    }
-   ]
-  },
   "11": {
    "descansa": "FUTSAL CORRALEÑO",
    "partidos": [
@@ -335,49 +253,77 @@
      "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
      "fecha": "2026-12-19",
      "hora": "17:00",
-     "campo": "P.M. DE DAIMIEL"
+     "campo": "P.M. DE DAIMIEL",
+     "goles": [
+      3,
+      5
+     ]
     },
     {
      "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
      "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
      "fecha": "2026-12-19",
      "hora": "18:30",
-     "campo": "PABELLON REY FELIPE"
+     "campo": "PABELLON REY FELIPE",
+     "goles": [
+      8,
+      1
+     ]
     },
     {
      "local": "VILLARRUBIA FS",
      "visitante": "FUTBOL SALA RENACER ARGAMASILLA",
      "fecha": "2026-12-19",
      "hora": "18:30",
-     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
+     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS",
+     "goles": [
+      4,
+      0
+     ]
     },
     {
      "local": "C.D. SAN CARLOS DEL VALLE",
      "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
      "fecha": "2026-12-19",
      "hora": "19:00",
-     "campo": "PABELLON MANOLO EL DEL BOMBO"
+     "campo": "PABELLON MANOLO EL DEL BOMBO",
+     "goles": [
+      3,
+      0
+     ]
     },
     {
      "local": "F.S. PORZUNA",
      "visitante": "ACEITES MORAL ORO F.S. \"B\"",
      "fecha": "2026-12-19",
      "hora": "19:00",
-     "campo": "P.M. DE PORZUNA"
+     "campo": "P.M. DE PORZUNA",
+     "goles": [
+      4,
+      2
+     ]
     },
     {
      "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
      "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
      "fecha": "2026-12-19",
      "hora": "19:15",
-     "campo": "P.M. ANTONIO RIVILLA"
+     "campo": "P.M. ANTONIO RIVILLA",
+     "goles": [
+      1,
+      3
+     ]
     },
     {
      "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
      "visitante": "C.D. F.S. CHILLON",
      "fecha": "2026-12-19",
      "hora": "19:30",
-     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
+     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO",
+     "goles": [
+      5,
+      4
+     ]
     }
    ]
   },
@@ -432,6 +378,60 @@
      "fecha": "2027-01-09",
      "hora": "",
      "campo": "PABELLON JUAN DE DIOS ROMAN"
+    }
+   ]
+  },
+  "13": {
+   "descansa": "F.S. PORZUNA",
+   "partidos": [
+    {
+     "local": "C.D. F.S. CHILLON",
+     "visitante": "CONSTR. NACO F.S. PIEDRABUENA",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "P.M. DE CHILLON"
+    },
+    {
+     "local": "CLUB DEPORTIVO TORRALBEÑO/TALAVERANA",
+     "visitante": "IPC SERVICIOS F.S. / C.D. CIUDAD DE PUERTOLLANO",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "COMPLEJO DEPORTIVO EUFEMIO VELASCO"
+    },
+    {
+     "local": "SALESIANOS CIUDAD REAL / COMERCIAL MUÑOZ",
+     "visitante": "C.D. CARRIÓN DE CALATRAVA F.S.",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "PABELLON REY FELIPE"
+    },
+    {
+     "local": "C.D. SAN CARLOS DEL VALLE",
+     "visitante": "FUTBOL SALA RENACER ARGAMASILLA",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "PABELLON MANOLO EL DEL BOMBO"
+    },
+    {
+     "local": "CODAITRANS DAIMIEL FUTBOL SALA \"B\"",
+     "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "P.M. DE DAIMIEL"
+    },
+    {
+     "local": "VILLARRUBIA FS",
+     "visitante": "ACEITES MORAL ORO F.S. \"B\"",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "P.M. DE VILLARRUBIA DE LOS OJOS"
+    },
+    {
+     "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
+     "visitante": "FUTSAL CORRALEÑO",
+     "fecha": "2027-01-16",
+     "hora": "",
+     "campo": "P.M. ANTONIO RIVILLA"
     }
    ]
   }
