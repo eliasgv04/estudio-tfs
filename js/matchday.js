@@ -1,71 +1,51 @@
-/* Plantilla MATCHDAY.
-   Sénior: tres fotos en franjas sobre el fondo de la plantilla. Medidas tomadas de
-   referencias/MATCHDAYEJEMPLO.JPG (post); en el story las tres franjas reparten el cuadro
-   alto y título, datos y escudos guardan su sitio respecto a ellas.
-   Juvenil: una sola foto (del juvenil hay menos fotos), diseño propio con la misma
-   identidad: foto a sangre con el borde desenfocado, velo oscuro desde abajo y, abajo y
-   centrado, los escudos (juntos, como en el resto de carteles), el título "MATCHday" y la
-   hora y el pabellón. */
+/* Plantilla MATCHDAY. Las dos categorías con una sola foto a sangre (borde desenfocado),
+   pero cada una con su composición, para que no se confundan:
+   - Sénior, como un cartel de partido: "MATCHday" grande arriba a la derecha; abajo los
+     escudos separados a los lados y entre ellos la hora en grande con "HOY" en amarillo;
+     debajo el pabellón entre dos filetes amarillos. Oscurecido arriba y abajo.
+   - Juvenil: abajo y centrado, los escudos juntos, el título "MATCHday" y la hora y el
+     pabellón en una línea. */
 
-const FONDO = "assets/plantillas/matchday.jpg";
+const AMARILLO = "#f4c51d";
+const CX = 1021;
 
-const POST = {
-  // La plantilla del post es el fondo entero (ya trae líneas y patrocinadores).
-  fondo: { src: FONDO },
-  liga: { x: 210, y: 155, tam: 152 },
-  // Huecos de las fotos (entre ellos se ve el fondo dorado).
-  tiras: [
-    { x0: 205, y0: 139, x1: 1838, y1: 700 },
-    { x0: 205, y0: 733, x1: 1838, y1: 1296 },
-    { x0: 205, y0: 1330, x1: 1838, y1: 1892 },
-  ],
-  // "MATCHday": recortado del ejemplo (la cursiva de "day" no es ninguna de nuestras fuentes).
-  titulo: { x: 247, y: 812 },
-  // Hora y pabellón en una línea, centrada, en Futura Condensed Medium.
-  // Con un degradado oscuro suave detrás para que se lea sobre cualquier foto.
-  datos: { cx: 1053, base: 1261, altoMayus: 38, anchoMax: 1500, sombra: true },
-  // Escudos en blanco sobre el corte entre la primera y la segunda foto.
+const SENIOR_POST = {
+  plantilla: "assets/plantillas/clasificacion.png", // solo líneas y patrocinadores
+  degradado: "abajo",
+  liga: { x: 240, y: 174, tam: 150 },
+  // Oscurecido de arriba (por el título) y de abajo (por el bloque del partido).
+  veloArriba: { hasta: 760, opacidad: 0.45 },
+  velo: { desde: 1050, hasta: 1892 },
+  titulo: { derecha: 1795, y: 190, escala: 0.74 },
   escudos: {
-    cx: { local: 932, visitante: 1162 },
-    abajo: 784,
-    nuestro: { ancho: 240, alto: 236 },
-    rival: { ancho: 210, alto: 222 },
+    cx: { local: 520, visitante: 1522 },
+    abajo: 1700,
+    nuestro: { ancho: 330, alto: 325 },
+    rival: { ancho: 290, alto: 307 },
   },
+  hoy: { cx: CX, base: 1478, altoMayus: 40 },
+  hora: { cx: CX, base: 1690, alto: 180, anchoMax: 560 },
+  pabellon: { cx: CX, base: 1812, altoMayus: 34, anchoMax: 1100, filete: { x0: 300, x1: 1742, hueco: 34, grosor: 4 } },
 };
 
-// Story: tres franjas iguales en el cuadro alto, con los mismos huecos de 33 px.
-const CAJA_STORY = Estudio.FORMATOS.story.caja;
-const HUECO = 33;
-const ALTO_TIRA = (CAJA_STORY.y1 - CAJA_STORY.y0 - 2 * HUECO) / 3;
-const tirasStory = [0, 1, 2].map((i) => {
-  const y0 = Math.round(CAJA_STORY.y0 + 1 + i * (ALTO_TIRA + HUECO));
-  return { x0: 205, y0, x1: 1838, y1: Math.round(y0 + ALTO_TIRA) };
-});
-// Título y datos: mismo sitio respecto al centro de la franja del medio.
-const CENTRO = (t) => (t.y0 + t.y1) / 2;
-const BAJA_CENTRO = Math.round(CENTRO(tirasStory[1]) - CENTRO(POST.tiras[1]));
-// Escudos: mismo sitio respecto al borde de arriba de la franja del medio.
-const BAJA_ESCUDOS = tirasStory[1].y0 - POST.tiras[1].y0;
-
-// En el story la línea de hora y pabellón, los escudos y el logo van más grandes
-// (se ve a pantalla completa y de pasada).
-const STORY = {
-  // Del fondo solo la zona de dentro del cuadro (sin líneas ni patrocinadores),
-  // y encima el marco del story.
-  fondo: { src: FONDO, recorte: [212, 145, 1830, 1885] },
+// Story: arriba igual; el bloque de abajo baja con la línea de abajo y va más grande.
+const BAJA = Estudio.FORMATOS.story.caja.y1 - Estudio.FORMATOS.post.caja.y1;
+const SENIOR_STORY = {
   plantilla: Estudio.MARCO_STORY,
-  sombraPatrocinadores: true,
-  liga: { x: 200, y: POST.liga.y + (CAJA_STORY.y0 - Estudio.FORMATOS.post.caja.y0) - 10, tam: 190 },
-  tiras: tirasStory,
-  titulo: { ...POST.titulo, y: POST.titulo.y + BAJA_CENTRO },
-  // Un poco a la izquierda para no chocar con la cola de la "y" de "day".
-  datos: { cx: 975, base: POST.datos.base + BAJA_CENTRO + 30, altoMayus: 52, anchoMax: 1440, sombra: true },
+  degradado: "abajo",
+  liga: { x: 230, y: 164, tam: 190 },
+  veloArriba: { hasta: 950, opacidad: 0.45 },
+  velo: { desde: 2300, hasta: 3485 },
+  titulo: { derecha: 1795, y: 215, escala: 0.86 },
   escudos: {
-    cx: { local: 900, visitante: 1180 },
-    abajo: POST.escudos.abajo + BAJA_ESCUDOS + 20,
-    nuestro: { ancho: 300, alto: 295 },
-    rival: { ancho: 262, alto: 277 },
+    cx: { local: 520, visitante: 1522 },
+    abajo: 1700 + BAJA - 40,
+    nuestro: { ancho: 380, alto: 374 },
+    rival: { ancho: 334, alto: 353 },
   },
+  hoy: { cx: CX, base: 1478 + BAJA - 90, altoMayus: 50 },
+  hora: { cx: CX, base: 1690 + BAJA - 40, alto: 215, anchoMax: 600 },
+  pabellon: { cx: CX, base: 1812 + BAJA + 20, altoMayus: 46, anchoMax: 1250, filete: { x0: 300, x1: 1742, hueco: 40, grosor: 5 } },
 };
 
 /* ---------- Juvenil: una sola foto ---------- */
@@ -108,7 +88,7 @@ const JUVENIL_STORY = {
 
 const TITULO = "assets/plantillas/matchday-titulo.png";
 
-const { estado, FUTURA_CONDENSADA_MEDIA } = Estudio;
+const { estado, FUTURA, FUTURA_CONDENSADA_MEDIA, ANTON } = Estudio;
 Object.assign(estado, { velo: 0.6 });
 
 let titulo = null;
@@ -117,38 +97,63 @@ function pintarDatos(ctx, d) {
   const texto = [Estudio.horaTexto(), estado.pabellon.trim().toUpperCase()].filter(Boolean).join(" ");
   ctx.textAlign = "center";
   const tam = Lienzo.tamParaAlto(ctx, FUTURA_CONDENSADA_MEDIA, "H", d.altoMayus);
-  if (d.sombra && texto) {
-    ctx.font = FUTURA_CONDENSADA_MEDIA(tam);
-    const ancho = Math.min(ctx.measureText(texto).width, d.anchoMax);
-    sombraOvalada(ctx, d.cx, d.base - d.altoMayus / 2, ancho / 2 + d.altoMayus * 2.5, d.altoMayus * 1.9);
-  }
   Estudio.textoAjustado(ctx, texto, FUTURA_CONDENSADA_MEDIA, tam, d.cx, d.base, d.anchoMax);
 }
 
-// Mancha oscura ovalada que se difumina hacia los bordes (centro cx, cy y radios rx, ry).
-function sombraOvalada(ctx, cx, cy, rx, ry) {
-  ctx.save();
-  ctx.translate(cx, cy);
-  ctx.scale(rx / ry, 1);
-  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, ry);
-  g.addColorStop(0, "rgba(0,0,0,0.6)");
-  g.addColorStop(0.55, "rgba(0,0,0,0.42)");
-  g.addColorStop(1, "rgba(0,0,0,0)");
+// Velo: solo dentro del cuadro, para no oscurecer las líneas blancas.
+function pintarVelo(ctx, desde, hasta, arriba, abajo) {
+  const c = Estudio.caja();
+  const g = ctx.createLinearGradient(0, desde, 0, hasta);
+  g.addColorStop(0, `rgba(0,0,0,${arriba})`);
+  g.addColorStop(1, `rgba(0,0,0,${abajo})`);
   ctx.fillStyle = g;
-  ctx.fillRect(-ry, -ry, 2 * ry, 2 * ry);
-  ctx.restore();
+  ctx.fillRect(c.x0 + 2, desde, c.x1 - c.x0 - 4, hasta - desde);
   ctx.fillStyle = "#fff";
 }
 
-function pintarJuvenil(ctx, D) {
-  // Velo: solo dentro del cuadro, para no oscurecer las líneas blancas.
+function pintarSenior(ctx, D) {
   const c = Estudio.caja();
-  const g = ctx.createLinearGradient(0, D.velo.desde, 0, D.velo.hasta);
-  g.addColorStop(0, "rgba(0,0,0,0)");
-  g.addColorStop(1, `rgba(0,0,0,${estado.velo})`);
-  ctx.fillStyle = g;
-  ctx.fillRect(c.x0 + 2, D.velo.desde, c.x1 - c.x0 - 4, c.y1 - D.velo.desde);
-  ctx.fillStyle = "#fff";
+  pintarVelo(ctx, c.y0 + 2, D.veloArriba.hasta, D.veloArriba.opacidad, 0);
+  pintarVelo(ctx, D.velo.desde, c.y1, 0, estado.velo);
+
+  if (titulo) {
+    const [w, h] = [titulo.naturalWidth * D.titulo.escala, titulo.naturalHeight * D.titulo.escala];
+    ctx.drawImage(titulo, D.titulo.derecha - w, D.titulo.y, w, h);
+  }
+
+  Estudio.pintarEscudos(ctx, D.escudos);
+
+  // "HOY" en amarillo y la hora grande (sin hora, "HOY" ocupa su sitio).
+  ctx.textAlign = "center";
+  if (estado.hora) {
+    ctx.fillStyle = AMARILLO;
+    ctx.font = FUTURA(700)(Lienzo.tamParaAlto(ctx, FUTURA(700), "H", D.hoy.altoMayus));
+    ctx.letterSpacing = `${D.hoy.altoMayus * 0.35}px`;
+    ctx.fillText("HOY", D.hoy.cx, D.hoy.base);
+    ctx.letterSpacing = "0px";
+    ctx.fillStyle = "#fff";
+  }
+  Estudio.textoAjustado(ctx, estado.hora || "HOY", ANTON, Lienzo.tamParaAlto(ctx, ANTON, "H", D.hora.alto),
+    D.hora.cx, D.hora.base, D.hora.anchoMax);
+
+  // Pabellón entre dos filetes amarillos.
+  const p = D.pabellon;
+  const texto = estado.pabellon.trim().toUpperCase();
+  if (texto) {
+    const tam = Lienzo.tamParaAlto(ctx, FUTURA_CONDENSADA_MEDIA, "H", p.altoMayus);
+    ctx.font = FUTURA_CONDENSADA_MEDIA(tam);
+    const ancho = Math.min(ctx.measureText(texto).width, p.anchoMax);
+    Estudio.textoAjustado(ctx, texto, FUTURA_CONDENSADA_MEDIA, tam, p.cx, p.base, p.anchoMax);
+    const y = p.base - p.altoMayus / 2 - p.filete.grosor / 2;
+    ctx.fillStyle = AMARILLO;
+    ctx.fillRect(p.filete.x0, y, p.cx - ancho / 2 - p.filete.hueco - p.filete.x0, p.filete.grosor);
+    ctx.fillRect(p.cx + ancho / 2 + p.filete.hueco, y, p.filete.x1 - (p.cx + ancho / 2 + p.filete.hueco), p.filete.grosor);
+    ctx.fillStyle = "#fff";
+  }
+}
+
+function pintarJuvenil(ctx, D) {
+  pintarVelo(ctx, D.velo.desde, Estudio.caja().y1, 0, estado.velo);
 
   Estudio.pintarEscudos(ctx, D.escudos);
 
@@ -159,35 +164,20 @@ function pintarJuvenil(ctx, D) {
   pintarDatos(ctx, D.datos);
 }
 
-// Con el juvenil solo se pide una foto: se ocultan las otras dos y su zoom.
-function mostrarFotos() {
-  const juvenil = estado.equipo === "juvenil";
-  document.querySelectorAll(".solo-senior").forEach((el) => (el.hidden = juvenil));
-  document.getElementById("nombre-foto-0").textContent = juvenil ? "Elegir foto" : "Foto de arriba";
-  document.getElementById("nombre-zoom-0").textContent = juvenil ? "Zoom" : "Zoom arriba";
-  document.querySelector(".solo-juvenil").hidden = !juvenil;
-}
-document.querySelectorAll('input[name="equipo"]').forEach((el) => el.addEventListener("change", mostrarFotos));
 Estudio.enlazar("velo", "velo", Number);
 
 Estudio.iniciar({
   nombre: "matchday",
   disenos: {
-    senior: { post: POST, story: STORY },
+    senior: { post: SENIOR_POST, story: SENIOR_STORY },
     juvenil: { post: JUVENIL_POST, story: JUVENIL_STORY },
   },
   async alCargar() {
     titulo = await Lienzo.cargarImagen(TITULO);
-    mostrarFotos();
   },
   pintarTextos(ctx, D) {
-    if (D.tiras) {
-      Estudio.pintarEscudos(ctx, D.escudos);
-      if (titulo) ctx.drawImage(titulo, D.titulo.x, D.titulo.y);
-      pintarDatos(ctx, D.datos);
-    } else {
-      pintarJuvenil(ctx, D);
-    }
+    if (D.hora) pintarSenior(ctx, D);
+    else pintarJuvenil(ctx, D);
   },
 });
 
