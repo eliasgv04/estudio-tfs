@@ -1089,7 +1089,123 @@
      "penalti": false
     }
    ]
+  },
+  "11": {
+   "jornada": 11,
+   "acta": "607832",
+   "fecha": "2026-12-19",
+   "hora": "19:15",
+   "local": "AUTOCARES RIVILLA PUERTOLLANO F.S.",
+   "visitante": "CONFECCIONES CARCONGA TORRENUEVA FS",
+   "golesFavor": 3,
+   "golesContra": 1,
+   "convocados": [
+    {
+     "id": "469403",
+     "dorsal": "16",
+     "nombre": "TAMAYO CHICHARRO, JOSE ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "1181875",
+     "dorsal": "4",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "titular": true
+    },
+    {
+     "id": "480717",
+     "dorsal": "6",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "titular": true
+    },
+    {
+     "id": "2150238",
+     "dorsal": "9",
+     "nombre": "GONZALEZ VALDEPEÑAS, ANTONIO",
+     "titular": true
+    },
+    {
+     "id": "469407",
+     "dorsal": "10",
+     "nombre": "VIVAR MARTIN, ADRIAN",
+     "titular": true
+    },
+    {
+     "id": "1851514",
+     "dorsal": "21",
+     "nombre": "CASTELLANOS SIMÓN, IGNACIO",
+     "titular": false
+    },
+    {
+     "id": "473803",
+     "dorsal": "2",
+     "nombre": "ORTIZ NAVAS, CARLOS JESUS",
+     "titular": false
+    },
+    {
+     "id": "21146",
+     "dorsal": "3",
+     "nombre": "TERCERO MORENO, JOSE VICENTE",
+     "titular": false
+    },
+    {
+     "id": "1316746",
+     "dorsal": "8",
+     "nombre": "LEON GRANADOS, ALVARO",
+     "titular": false
+    },
+    {
+     "id": "2462230",
+     "dorsal": "11",
+     "nombre": "SIMON ARCE, VICTOR MANUEL",
+     "titular": false
+    },
+    {
+     "id": "663203",
+     "dorsal": "17",
+     "nombre": "PRIETO ARROYO, GUILLERMO",
+     "titular": false
+    },
+    {
+     "id": "471017",
+     "dorsal": "18",
+     "nombre": "ROS CAÑAVERAS, MARC",
+     "titular": false
+    },
+    {
+     "id": "474523",
+     "dorsal": "23",
+     "nombre": "RUBIO CIORRAGA, ALBERTO",
+     "titular": false
+    },
+    {
+     "id": "471022",
+     "dorsal": "77",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "titular": false
+    }
+   ],
+   "goles": [
+    {
+     "id": "1181875",
+     "nombre": "VIVAR MARTIN, SALVADOR",
+     "minuto": 19,
+     "penalti": false
+    },
+    {
+     "id": "471022",
+     "nombre": "GARCIA LAGUNA, JESUS",
+     "minuto": 24,
+     "penalti": false
+    },
+    {
+     "id": "480717",
+     "nombre": "CASTELLANOS SANTOS, BORJA",
+     "minuto": 26,
+     "penalti": false
+    }
+   ]
   }
  },
- "actualizado": "2026-12-15T00:47:33.858Z"
+ "actualizado": "2026-12-21T14:27:15.047Z"
 }
