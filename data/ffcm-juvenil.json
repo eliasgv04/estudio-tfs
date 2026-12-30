@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:39:17.276Z",
+ "actualizado": "2026-12-30T13:46:03.058Z",
  "jornadas": [
   {
    "n": 1,
@@ -242,18 +242,18 @@
      "campo": "P.M. DE MEMBRILLA"
     },
     {
-     "local": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
-     "visitante": "FUTSAL CORRALEÑO",
-     "fecha": "2027-01-16",
-     "hora": "",
-     "campo": "P.M. ANTONIO SERRANO"
-    },
-    {
      "local": "MIGUELTURRA F.S.",
      "visitante": "MOLINA CARPINEROS MORAL FS",
      "fecha": "2027-01-16",
      "hora": "",
      "campo": "P.M. DE MIGUELTURRA"
+    },
+    {
+     "local": "F.S. LA SOLANA LA FRAGUA DE PÉREZ",
+     "visitante": "FUTSAL CORRALEÑO",
+     "fecha": "2027-01-16",
+     "hora": "16:30",
+     "campo": "P.M. ANTONIO SERRANO"
     }
    ]
   },
